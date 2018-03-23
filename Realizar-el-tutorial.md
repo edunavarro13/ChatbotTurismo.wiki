@@ -9,4 +9,4 @@ Con este tutorial crearé una aplicación que solo podrá seguir 3 comandos:
 
 ## Issues
 
-- [ ] [Realizar tutorial IBM](https://github.com/edunavarro13/ChatbotTurismo/issues/1)
+- [X] [Realizar tutorial IBM](https://github.com/edunavarro13/ChatbotTurismo/issues/1)
