@@ -2,6 +2,8 @@
 * Debemos crear el logo corporativo de nuestra app.
 * Debemos introducirlo en la app como imagen principal.
 
+La imagen que he modificado para la app es esta: [imagen_pato](https://pixabay.com/es/canard-tapa-pato-pato-real-2023317/). Como podemos ver, es de una página de imágenes gratuitas por lo que no tiene copyright.
+
 ## Issues
 
 - [ ] [Crear app dUAck](https://github.com/edunavarro13/ChatbotTurismo/issues/3)
