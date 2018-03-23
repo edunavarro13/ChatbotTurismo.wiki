@@ -2,4 +2,6 @@
 * Debemos crear el logo corporativo de nuestra app.
 * Debemos introducirlo en la app como imagen principal.
 
-[Crear app dUAck](https://github.com/edunavarro13/ChatbotTurismo/issues/3)
+## Issues
+
+- [ ] [Crear app dUAck](https://github.com/edunavarro13/ChatbotTurismo/issues/3)
