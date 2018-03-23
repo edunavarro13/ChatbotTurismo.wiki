@@ -1,6 +1,6 @@
 | Pendientes |
 | ---------- |
-| [**Crear app dUAck**](https://github.com/edunavarro13/ChatbotTurismo/wiki/Crear-logo-dUAck): Crear el logo de la aplicación e introducirla en la app. |
+| [**Crear app dUAck**](https://github.com/edunavarro13/ChatbotTurismo/wiki/Crear-app-dUAck): Crear el logo de la aplicación e introducirla en la app. |
 
 | Terminadas |
 | ---------- |
