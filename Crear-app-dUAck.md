@@ -1,6 +1,7 @@
 * Debemos crear una app inicial **Hola mundo** de nombre dUAck y nombre de corporación **ua.es** (si creamos con nombre de dominio **example.com** Google Drive no nos deja subirlo)
 * Debemos crear el logo corporativo de nuestra app.
 * Debemos introducirlo en la app como imagen principal.
+* La app debe estar en formato chat (parecer una aplicación chat como Whatsapp, Telegram, etc...)
 
 La imagen que he modificado para la app es esta: [imagen_pato](https://pixabay.com/es/canard-tapa-pato-pato-real-2023317/). Como podemos ver, es de una página de imágenes gratuitas por lo que no tiene copyright.
 
