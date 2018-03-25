@@ -7,4 +7,4 @@ La imagen que he modificado para la app es esta: [imagen_pato](https://pixabay.c
 ## Issues
 
 - [X] [Crear app dUAck](https://github.com/edunavarro13/ChatbotTurismo/issues/3)
-- [ ] [dUAck en formato chat](https://github.com/edunavarro13/ChatbotTurismo/issues/5)
+- [X] [dUAck en formato chat](https://github.com/edunavarro13/ChatbotTurismo/issues/5)
