@@ -10,3 +10,4 @@ Con este tutorial crearé una aplicación que solo podrá seguir 3 comandos:
 ## Issues
 
 - [X] [Realizar tutorial IBM](https://github.com/edunavarro13/ChatbotTurismo/issues/1)
+- [ ] [Tutorial en formato chat](https://github.com/edunavarro13/ChatbotTurismo/issues/5)
