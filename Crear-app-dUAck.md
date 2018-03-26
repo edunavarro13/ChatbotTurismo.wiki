@@ -9,3 +9,4 @@ La imagen que he modificado para la app es esta: [imagen_pato](https://pixabay.c
 
 - [X] [Crear app dUAck](https://github.com/edunavarro13/ChatbotTurismo/issues/3)
 - [X] [dUAck en formato chat](https://github.com/edunavarro13/ChatbotTurismo/issues/5)
+- [ ] [Conectar dUAck a IBM](https://github.com/edunavarro13/ChatbotTurismo/issues/7)
