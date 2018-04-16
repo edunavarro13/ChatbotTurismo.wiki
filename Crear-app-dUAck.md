@@ -17,3 +17,4 @@ La imagen que he modificado para la app es esta: [imagen_pato](https://pixabay.c
 - [X] [Conectar dUAck a IBM](https://github.com/edunavarro13/ChatbotTurismo/issues/7)
 - [X] [Error conexion Internet](https://github.com/edunavarro13/ChatbotTurismo/issues/9)
 - [X] [Comprobar ubicación en dUAck](https://github.com/edunavarro13/ChatbotTurismo/issues/11)
+- [X] [Definir colores](https://github.com/edunavarro13/ChatbotTurismo/issues/12)
