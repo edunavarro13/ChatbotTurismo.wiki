@@ -9,6 +9,7 @@
 La imagen que he modificado para la app es esta: [imagen_pato](https://pixabay.com/es/canard-tapa-pato-pato-real-2023317/). Como podemos ver, es de una página de imágenes gratuitas por lo que no tiene copyright.
 
 [Workspace TFGduack](https://watson-assistant.ng.bluemix.net/eu-gb/89401f7d-d534-4072-bee3-6aef5a003252/workspaces/145540c7-0fb5-4bea-bf64-cb30ccc72c90/build/intents)
+[Gmail dUAck](duackchatbot@gmail.com)
 
 ## Issues
 
