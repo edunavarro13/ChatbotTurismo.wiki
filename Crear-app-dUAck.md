@@ -21,3 +21,4 @@ Gmail dUAck: duackchatbot@gmail.com
 - [X] [Comprobar ubicación en dUAck](https://github.com/edunavarro13/ChatbotTurismo/issues/11)
 - [X] [Definir colores](https://github.com/edunavarro13/ChatbotTurismo/issues/12)
 - [X] [Arreglar error rotacion](https://github.com/edunavarro13/ChatbotTurismo/issues/15)
+- [X] [Terminar beta](https://github.com/edunavarro13/ChatbotTurismo/issues/19)
