@@ -18,6 +18,6 @@ Con este tutorial crearé una aplicación que solo podrá seguir 3 comandos:
 
 - [X] [Realizar tutorial IBM](https://github.com/edunavarro13/ChatbotTurismo/issues/1)
 - [X] [Tutorial Intenciones](https://github.com/edunavarro13/ChatbotTurismo/issues/21)
-- [ ] [Tutorial simi-sim](https://github.com/edunavarro13/ChatbotTurismo/issues/26)
-- [ ] [Tutorial Mis lugares](https://github.com/edunavarro13/ChatbotTurismo/issues/23)
-- [ ] [Tutorial Localizacion](https://github.com/edunavarro13/ChatbotTurismo/issues/22)
+- [X] [Tutorial simi-sim](https://github.com/edunavarro13/ChatbotTurismo/issues/26)
+- [X] [Tutorial Mis lugares](https://github.com/edunavarro13/ChatbotTurismo/issues/23)
+- [X] [Tutorial Localizacion](https://github.com/edunavarro13/ChatbotTurismo/issues/22)
