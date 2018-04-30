@@ -17,4 +17,4 @@ Como parte opcional:
 
 ## Issues
 
-- [ ] [Crear app dUAck](https://github.com/edunavarro13/ChatbotTurismo/issues/3)
+- [ ] [Definir BD e información](https://github.com/edunavarro13/ChatbotTurismo/issues/14)
