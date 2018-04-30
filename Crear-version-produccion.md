@@ -12,3 +12,9 @@ Para ello, a la versión beta hay que añadirle:
 Como parte opcional:
 * Añadir lógica de hoteles.
 * Crear logueo.
+
+
+
+## Issues
+
+- [ ] [Crear app dUAck](https://github.com/edunavarro13/ChatbotTurismo/issues/3)
