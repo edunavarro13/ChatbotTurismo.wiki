@@ -18,3 +18,4 @@ Como parte opcional:
 ## Issues
 
 - [x] [Definir BD e información](https://github.com/edunavarro13/ChatbotTurismo/issues/14)
+- [ ] [Modo varios resultados](https://github.com/edunavarro13/ChatbotTurismo/issues/32)
