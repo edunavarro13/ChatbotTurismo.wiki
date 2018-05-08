@@ -20,3 +20,4 @@ Como parte opcional:
 - [x] [Definir BD e información](https://github.com/edunavarro13/ChatbotTurismo/issues/14)
 - [X] [Modo varios resultados](https://github.com/edunavarro13/ChatbotTurismo/issues/32)
 - [X] [Definir menu](https://github.com/edunavarro13/ChatbotTurismo/issues/13)
+- [ ] [Hoteles](https://github.com/edunavarro13/ChatbotTurismo/issues/37)
